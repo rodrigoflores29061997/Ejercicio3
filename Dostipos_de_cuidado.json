@@ -1,0 +1,12 @@
+{
+    "Pelicula": "Dos tipos de cuidado",
+    "Genero": "Comedia",
+    "FechaEstreno":"23/06/1953",
+    "Duracion":"2:00 hrs",
+    "Comentarios":[
+        {"usuario":"elvis","mensaje":"Me latio!"},
+        {"usuario":"Karla","mensaje":"Cuando sale la parte 2!"},
+        {"usuario":"Lizeth","mensaje":"Que ubo!"}
+        ]
+
+}

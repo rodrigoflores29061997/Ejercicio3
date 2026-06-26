@@ -1,0 +1,12 @@
+{
+    "Pelicula": "Yo antes de ti",
+    "Genero": "Comedia, Romantica",
+    "FechaEstreno":"23/062010",
+    "Duracion":"2:00 hrs",
+    "Comentarios":[
+        {"usuario":"Miguelon","mensaje":"Que ubo!"},
+        {"usuario":"Karla","mensaje":"Que ubo!"},
+        {"usuario":"Lizeth","mensaje":"Que ubo!"}
+        ]
+
+}

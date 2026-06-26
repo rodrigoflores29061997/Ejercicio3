@@ -1,0 +1,12 @@
+{
+    "Pelicula": "El conjuro",
+    "Genero": "Terror",
+    "FechaEstreno":"22/06/2012",
+    "Duracion":"2:30 hrs",
+    "Comentarios":[
+        {"usuario":"elvis","mensaje":"Me latio!"},
+        {"usuario":"Karla","mensaje":"Que meyo!!"},
+        {"usuario":"Lizeth","mensaje":"Mejor que la 2"}
+        ]
+
+}

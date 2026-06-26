@@ -1,0 +1,11 @@
+{
+    "Pelicula": "Barbie Cascanueces",
+    "Genero": "Aventura, Infantil,Romantica",
+    "FechaEstreno":"23/04/2001",
+    "Duracion":"1:30 hrs",
+    "Comentarios":[
+        {"usuario":"Rodrigo","mensaje":"La mejor peli de Barbie"},
+        {"usuario":"Karla","mensaje":"Tiene buena trama"},
+        {"usuario":"Lizeth","mensaje":"Gracias por agregarla"}
+        ]
+}
